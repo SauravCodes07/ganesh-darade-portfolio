@@ -1,0 +1,11 @@
+{
+  "title": "ganeshdarade",
+  "description": "Create stunning, personalized portfolios effortlessly with this user-friendly web application designed for professionals and creatives to showcase their work.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
